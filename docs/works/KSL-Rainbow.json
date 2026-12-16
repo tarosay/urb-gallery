@@ -1,0 +1,11 @@
+{
+  "title": "虹タイプ",
+  "author": "きゅぷ",
+  "group": "高津高校科学部",
+  "region": "大阪府",
+  "kind": "光る",
+  "desc": "LEDが虹色に光って表示されます",
+  "tags": ["LED", "KSL"],
+  "lab": "block",
+  "date": "2026-12-15"
+}
